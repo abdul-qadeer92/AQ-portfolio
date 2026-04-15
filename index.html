@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdul Qadeer — Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+   
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <nav class="nav-glass fixed top-0 left-0 right-0 z-50 h-16 flex items-center">
+        <div class="max-w-7xl mx-auto w-full px-5 md:px-8 flex items-center justify-between">
+            <a href="#hero" class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg flex items-center justify-center" style="background: linear-gradient(135deg, #710f24, #5d401e); box-shadow: 0 0 15px rgba(225,29,72,0.4);">
+                    <span class="text-white text-xs font-bold">AQ</span>
+                </div>
+                <span class="text-white font-medium text-sm tracking-tight">ABDUL QADEER</span>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="nav-link text-slate-500 hover:text-rose-400 text-[13px] font-light tracking-wide transition-colors duration-200">About</a>
+                <a href="#skills" class="nav-link text-slate-500 hover:text-rose-400 text-[13px] font-light tracking-wide transition-colors duration-200">Skills</a>
+                <a href="#projects" class="nav-link text-slate-500 hover:text-rose-400 text-[13px] font-light tracking-wide transition-colors duration-200">Projects</a>
+                <a href="#experience" class="nav-link text-slate-500 hover:text-rose-400 text-[13px] font-light tracking-wide transition-colors duration-200">Experience</a>
+                <a href="#contact" class="shiny-btn text-white text-xs font-medium px-5 py-2 rounded-lg">Let's Talk</a>
+            </div>
+            <button id="menuToggle" class="md:hidden text-slate-400 hover:text-white transition-colors">
+                <i data-lucide="menu" class="w-5 h-5"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 bottom-0 w-72 z-50 bg-neutral-950 border-l border-white/5 p-6 flex flex-col gap-6">
+        <button id="menuClose" class="self-end text-slate-400 hover:text-white transition-colors"><i data-lucide="x" class="w-5 h-5"></i></button>
+        <a href="#about" class="mobile-link text-slate-300 text-base font-light hover:text-rose-400 transition-colors">About</a>
+        <a href="#skills" class="mobile-link text-slate-300 text-base font-light hover:text-rose-400 transition-colors">Skills</a>
+        <a href="#projects" class="mobile-link text-slate-300 text-base font-light hover:text-rose-400 transition-colors">Projects</a>
+        <a href="#experience" class="mobile-link text-slate-300 text-base font-light hover:text-rose-400 transition-colors">Experience</a>
+        <a href="#contact" class="mobile-link shiny-btn text-white text-sm font-medium px-5 py-3 rounded-lg text-center mt-4">Let's Talk</a>
+    </div>
+    <div id="menuOverlay" class="fixed inset-0 bg-black/60 z-40 hidden"></div>
+
+    <section id="hero" class="relative min-h-screen flex items-center pt-16 overflow-hidden">
+        <div class="hero-glow absolute inset-0"></div>
+        <div class="absolute top-20 right-10 w-[500px] h-[500px] bg-rose-600/5 rounded-full blur-[150px] float"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-5 md:px-8 w-full">
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+              
+                <div class="lg:col-span-7 py-12 lg:py-0">
+                    <div class="reveal inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-rose-500/20 bg-rose-500/5 mb-8">
+                        <span class="relative flex h-2 w-2">
+                            <span class="absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75" style="animation: ping 1s cubic-bezier(0,0,0.2,1) infinite;"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-rose-500"></span>
+                        </span>
+                        <span class="text-xs font-medium text-rose-300 tracking-wider uppercase">Available for Work</span>
+                    </div>
+
+                    <h1 class="reveal text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-extralight leading-[1.05] tracking-tight mb-6" style="transition-delay:80ms;">
+                        I build<br>
+                        <span class="hero-gradient font-light">stunning</span> web<br>
+                        experiences
+                    </h1>
+
+                    <p class="reveal text-slate-500 text-base md:text-lg font-light leading-relaxed max-w-lg mb-10" style="transition-delay:160ms;">
+                        Full-stack developer & designer crafting elegant, high-performance applications with modern technologies.
+                    </p>
+
+                    <div class="reveal flex flex-wrap items-center gap-4 mb-14" style="transition-delay:240ms;">
+                        <a href="#projects" class="shiny-btn text-white text-sm font-medium px-8 py-3.5 rounded-xl flex items-center gap-2">
+                            View Projects <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                        <a href="#contact" class="text-slate-400 hover:text-white text-sm font-medium px-8 py-3.5 rounded-xl border border-white/8 hover:border-white/15 transition-all duration-300 flex items-center gap-2">
+                            <i data-lucide="play" class="w-4 h-4"></i> Watch Reel
+                        </a>
+                    </div>
+
+                  
+                    <div class="reveal grid grid-cols-3 gap-3 max-w-md" style="transition-delay:320ms;">
+                        <div class="stat-card rounded-2xl p-4 text-center">
+                            <div class="text-2xl font-light text-white">4+</div>
+                            <div class="text-[10px] text-slate-500 font-medium tracking-widest uppercase mt-1">Years</div>
+                        </div>
+                        <div class="stat-card rounded-2xl p-4 text-center">
+                            <div class="text-2xl font-light text-white">40+</div>
+                            <div class="text-[10px] text-slate-500 font-medium tracking-widest uppercase mt-1">Projects</div>
+                        </div>
+                        <div class="stat-card rounded-2xl p-4 text-center">
+                            <div class="text-2xl font-light text-white">30+</div>
+                            <div class="text-[10px] text-slate-500 font-medium tracking-widest uppercase mt-1">Clients</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 hidden lg:block">
+                    <div class="reveal relative" style="transition-delay:200ms;">
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="space-y-3">
+                                <div class="rounded-2xl overflow-hidden h-48">
+                                   
+                                    <img src="./re.jpg" alt="" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                                <div class="rounded-2xl overflow-hidden h-64">
+                                    <img src="./ai.jpg" alt="" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                            </div>
+                            <div class="space-y-3 pt-8">
+                                <div class="rounded-2xl overflow-hidden h-64">
+                                    <img src="./py.jpg" alt="" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                                <div class="rounded-2xl overflow-hidden h-48">
+                                    <img src="./da8f0f1d6748c4516a6f01884644723b.jpg" alt="" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700">
+                                </div>
+                            </div>
+                        </div>
+                       
+                        <div class="absolute -bottom-4 -left-4 glass rounded-xl p-3 float" style="pointer-events:none;">
+                            <div class="flex items-center gap-2">
+                                <div class="w-8 h-8 rounded-lg bg-rose-500/20 flex items-center justify-center">
+                                    <i data-lucide="heart" class="w-4 h-4 text-rose-400"></i>
+                                </div>
+                                <div>
+                                    <div class="text-xs font-medium text-white">100%</div>
+                                    <div class="text-[10px] text-slate-500">Satisfaction</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="relative py-24 md:py-32">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+            <div class="reveal mb-12">
+                <div class="line-accent mb-4"></div>
+                <h2 class="text-3xl md:text-4xl font-extralight tracking-tight">
+                    About <span class="hero-gradient font-light">Me</span>
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4">
+                
+                <div class="reveal md:col-span-1 md:row-span-2 bento-card glass group" style="transition-delay:100ms;">
+                    <div class="relative h-full min-h-[400px]">
+                        <img src="./unnamed.jpg" alt="Alex Morgan" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6">
+                            <h3 class="text-xl font-medium text-white mb-1">Abdul Qadeer</h3>
+                            <p class="text-sm text-rose-300 font-light">Full-Stack Developer & Designer</p>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="reveal md:col-span-2 glass rounded-[20px] p-8" style="transition-delay:200ms;">
+                    <p class="text-slate-400 font-light leading-[1.8] text-[15px]">
+                        I'm a developer and designer based in San Francisco with over 5 years of experience. I believe great software lives at the intersection of <span class="text-white font-light">beautiful design</span> and <span class="text-white font-light">clean engineering</span>. Every project I take on gets my full attention — from pixel-perfect UIs to rock-solid backend architectures.
+                    </p>
+                </div>
+
+               
+                <div class="reveal glass rounded-[20px] p-5 flex items-center gap-4" style="transition-delay:300ms;">
+                    <div class="w-10 h-10 rounded-xl bg-rose-500/10 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-rose-400"></i>
+                    </div>
+                    <div>
+                        <div class="text-[10px] text-slate-600 font-medium tracking-widest uppercase">Location</div>
+                        <div class="text-sm text-white font-light">karachi,pakistan</div>
+                    </div>
+                </div>
+
+                <div class="reveal glass rounded-[20px] p-5 flex items-center gap-4" style="transition-delay:350ms;">
+                    <div class="w-10 h-10 rounded-xl bg-rose-500/10 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="mail" class="w-4 h-4 text-rose-400"></i>
+                    </div>
+                    <div>
+                        <div class="text-[10px] text-slate-600 font-medium tracking-widest uppercase">Email</div>
+                        <div class="text-sm text-white font-light">aq0871633@gmaile.com</div>
+                    </div>
+                </div>
+
+               
+                <div class="reveal glass rounded-[20px] p-5 flex items-center gap-4" style="transition-delay:400ms;">
+                    <div class="w-10 h-10 rounded-xl bg-rose-500/10 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="graduation-cap" class="w-4 h-4 text-rose-400"></i>
+                    </div>
+                    <div>
+                        <div class="text-[10px] text-slate-600 font-medium tracking-widest uppercase">Education</div>
+                        <div class="text-sm text-white font-light">B.S. Computer Science</div>
+                    </div>
+                </div>
+
+                <div class="reveal glass rounded-[20px] p-5 flex items-center justify-between" style="transition-delay:450ms;">
+                    <div class="flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-xl bg-rose-500/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="download" class="w-4 h-4 text-rose-400"></i>
+                        </div>
+                        <div class="text-sm text-white font-light">Download Resume</div>
+                    </div>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4 text-rose-400"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="relative py-24 md:py-32">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-rose-950/5 to-transparent pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-5 md:px-8 relative z-10">
+            <div class="reveal mb-12">
+                <div class="line-accent mb-4"></div>
+                <h2 class="text-3xl md:text-4xl font-extralight tracking-tight">
+                    My <span class="hero-gradient font-light">Skills</span>
+                </h2>
+            </div>
+
+           
+            <div class="grid md:grid-cols-2 gap-4 mb-10">
+              
+                <div class="reveal glass rounded-[20px] p-8" style="transition-delay:100ms;">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-rose-500/10 flex items-center justify-center">
+                            <i data-lucide="monitor" class="w-5 h-5 text-rose-400"></i>
+                        </div>
+                        <h3 class="text-base font-medium text-white">Frontend</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">React / Next.js</span><span class="text-[11px] text-slate-600">85%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:95%; background: linear-gradient(90deg, #e11d48, #fda4af);"></div></div></div>
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">TypeScript</span><span class="text-[11px] text-slate-600">90%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:90%; background: linear-gradient(90deg, #e11d48, #fda4af);"></div></div></div>
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">Tailwind CSS</span><span class="text-[11px] text-slate-600">98%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:98%; background: linear-gradient(90deg, #e11d48, #fda4af);"></div></div></div>
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">Vue.js</span><span class="text-[11px] text-slate-600">80%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:80%; background: linear-gradient(90deg, #e11d48, #fda4af);"></div></div></div>
+                    </div>
+                </div>
+
+               
+                <div class="reveal glass rounded-[20px] p-8" style="transition-delay:200ms;">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="w-10 h-10 rounded-xl bg-rose-500/10 flex items-center justify-center">
+                            <i data-lucide="server" class="w-5 h-5 text-rose-400"></i>
+                        </div>
+                        <h3 class="text-base font-medium text-white">Backend</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">Node.js / Express</span><span class="text-[11px] text-slate-600">90%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:92%; background: linear-gradient(90deg, #f43f5e, #fb7185);"></div></div></div>
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">Python / Django</span><span class="text-[11px] text-slate-600">85%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:85%; background: linear-gradient(90deg, #f43f5e, #fb7185);"></div></div></div>
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">PostgreSQL / MongoDB</span><span class="text-[11px] text-slate-600">88%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:88%; background: linear-gradient(90deg, #f43f5e, #fb7185);"></div></div></div>
+                        <div class="skill-item"><div class="flex justify-between mb-1.5"><span class="text-sm text-slate-300 font-light">AWS / Docker</span><span class="text-[11px] text-slate-600">68%</span></div><div class="h-1 bg-white/5 rounded-full overflow-hidden"><div class="skill-fill h-full rounded-full" style="--fill:78%; background: linear-gradient(90deg, #f43f5e, #fb7185);"></div></div></div>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="reveal grid grid-cols-4 sm:grid-cols-6 md:grid-cols-8 gap-3" style="transition-delay:300ms;">
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="atom" class="w-6 h-6 text-rose-400"></i><span class="text-[10px] text-slate-500 font-medium">React</span></div>
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="triangle" class="w-6 h-6 text-sky-400"></i><span class="text-[10px] text-slate-500 font-medium">Next.js</span></div>
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="file-code-2" class="w-6 h-6 text-blue-300"></i><span class="text-[10px] text-slate-500 font-medium">TypeScript</span></div>
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="wind" class="w-6 h-6 text-teal-400"></i><span class="text-[10px] text-slate-500 font-medium">Tailwind</span></div>
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="server" class="w-6 h-6 text-green-400"></i><span class="text-[10px] text-slate-500 font-medium">Node.js</span></div>
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="database" class="w-6 h-6 text-rose-300"></i><span class="text-[10px] text-slate-500 font-medium">PostgreSQL</span></div>
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="git-branch" class="w-6 h-6 text-orange-400"></i><span class="text-[10px] text-slate-500 font-medium">Git</span></div>
+                <div class="glass rounded-2xl p-4 flex flex-col items-center gap-2 cursor-default"><i data-lucide="figma" class="w-6 h-6 text-pink-400"></i><span class="text-[10px] text-slate-500 font-medium">Figma</span></div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="projects" class="relative py-24 md:py-32">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+                <div class="reveal">
+                    <div class="line-accent mb-4"></div>
+                    <h2 class="text-3xl md:text-4xl font-extralight tracking-tight">
+                        Featured <span class="hero-gradient font-light">Work</span>
+                    </h2>
+                </div>
+               
+            </div>
+
+            <div id="projectsGrid">
+
+                <div class="reveal project-card mb-4" data-category="web" style="transition-delay:100ms;">
+                    <div class="glass rounded-[20px] overflow-hidden group">
+                        <div class="project-img-wrap relative h-64 md:h-80 overflow-hidden">
+                            <img src="./dd.jpg" alt="Featured Project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-6 left-6 z-10 flex gap-2">
+                                <span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-rose-600/90 text-white backdrop-blur-sm">Featured</span>
+                                <span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-white/10 text-white backdrop-blur-sm">React</span>
+                            </div>
+                        </div>
+                        <div class="p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                            <div>
+                                <h3 class="text-xl font-medium text-white mb-2">Web Developer</h3>
+                                <p class="text-sm text-slate-500 font-light max-w-xl leading-relaxed">Full-stack developer & designer crafting elegant, high-performance applications with modern technologies.</p>
+                            </div>
+                            <div class="flex items-center gap-4 flex-shrink-0">
+                                <a href="#" class="text-rose-400 hover:text-rose-300 text-xs font-medium flex items-center gap-1.5 transition-colors">Live Demo <i data-lucide="external-link" class="w-3 h-3"></i></a>
+                                <a href="https://github.com abdul qadeer92" class="text-slate-600 hover:text-slate-400 text-xs font-medium flex items-center gap-1.5 transition-colors">GitHub <i data-lucide="github" class="w-3 h-3"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+               
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
+                     <div class="reveal project-card glass rounded-[20px] overflow-hidden group" data-category="design" style="transition-delay:200ms;">
+                        <div class="project-img-wrap relative h-48 overflow-hidden">
+                            <img src="./hos.jpg" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 right-4 z-10"><span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-pink-600/80 text-white backdrop-blur-sm">Figma</span></div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-medium text-white mb-1.5"> Qais Medi care</h3>
+                            <p class="text-sm text-slate-500 font-light leading-relaxed mb-3">We provide comprehensive healthcare management with state-of-the-art facilities, experienced doctors, and personalized patient care.</p>
+                            <a href="https://abdul-qadeer92.github.io/Mini-Hackathon/" class="text-rose-400 hover:text-rose-300 text-xs font-medium flex items-center gap-1.5 transition-colors">View <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                        </div>
+                    </div>
+
+
+                    
+                    <div class="reveal project-card glass rounded-[20px] overflow-hidden group" data-category="mobile" style="transition-delay:150ms;">
+                        <div class="project-img-wrap relative h-48 overflow-hidden">
+                            <img src="./ol.jpg" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 right-4 z-10"><span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-emerald-600/80 text-white backdrop-blur-sm">React Native</span></div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-medium text-white mb-1.5">olx-landing-page</h3>
+                            <p class="text-sm text-slate-500 font-light leading-relaxed mb-3">A modern and responsive landing page design for an OLX-style online marketplace.
+</p>
+                            <a href="https://abdul-qadeer92.github.io/olx-landing-page/" class="text-rose-400 hover:text-rose-300 text-xs font-medium flex items-center gap-1.5 transition-colors">View ><i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                        </div>
+                    </div>
+
+                   
+
+              
+
+                    <div class="reveal project-card glass rounded-[20px] overflow-hidden group" data-category="web" style="transition-delay:300ms;">
+                        <div class="project-img-wrap relative h-48 overflow-hidden">
+                            <img src="./reg.jpg" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 right-4 z-10"><span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-amber-600/80 text-white backdrop-blur-sm">Python</span></div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-medium text-white mb-1.5">Student Registration Form</h3>
+                            <p class="text-sm text-slate-500 font-light leading-relaxed mb-3">Please complete the details below. Fields marked with * are required. (HTML/CSS only — no JavaScript.)</p>
+                            <a href="https://abdul-qadeer92.github.io/registered-form-/" class="text-rose-400 hover:text-rose-300 text-xs font-medium flex items-center gap-1.5 transition-colors">View <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                        </div>
+                    </div>
+
+
+                    <div class="reveal project-card glass rounded-[20px] overflow-hidden group" data-category="design" style="transition-delay:350ms;">
+                        <div class="project-img-wrap relative h-48 overflow-hidden">
+                            <img src="./coff.jpg" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 right-4 z-10"><span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-pink-600/80 text-white backdrop-blur-sm">UI Kit</span></div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-medium text-white mb-1.5">Qais Coffee</h3>
+                            <p class="text-sm text-slate-500 font-light leading-relaxed mb-3">200+ components design system with dark & light themes.</p>
+                            <a href="https://abdul-qadeer92.github.io/Qais-coffee/" class="text-rose-400 hover:text-rose-300 text-xs font-medium flex items-center gap-1.5 transition-colors">View <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="reveal project-card glass rounded-[20px] overflow-hidden group" data-category="mobile" style="transition-delay:400ms;">
+                        <div class="project-img-wrap relative h-48 overflow-hidden">
+                            <img src="./s.jpg" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 right-4 z-10"><span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-violet-600/80 text-white backdrop-blur-sm">Flutter</span></div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-medium text-white mb-1.5">SMIT Portel</h3>
+                            <p class="text-sm text-slate-500 font-light leading-relaxed mb-3">Modern Web Application Development</p>
+                            <a href="https://abdul-qadeer92.github.io/SMIT_portal-/" class="text-rose-400 hover:text-rose-300 text-xs font-medium flex items-center gap-1.5 transition-colors">View <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                        </div>
+                    </div>
+
+
+      <div class="reveal project-card glass rounded-[20px] overflow-hidden group" data-category="web" style="transition-delay:250ms;">
+                        <div class="project-img-wrap relative h-48 overflow-hidden">
+                            <img src="./08dff6fb4cd92aad394bc14f9c6732b3.jpg" alt="" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                            <div class="absolute top-4 right-4 z-10"><span class="text-[10px] font-medium tracking-wider uppercase px-3 py-1 rounded-full bg-rose-600/80 text-white backdrop-blur-sm">Next.js</span></div>
+                        </div>
+                        <div class="p-5">
+                            <h3 class="text-base font-medium text-white mb-1.5">QAIS HOSPITEL AWARAN+</h3>
+                            <p class="text-sm text-slate-500 font-light leading-relaxed mb-3">Providing world-class healthcare with the latest technology and expert doctors.</p>
+                            <a href=" https://abdul-qadeer92.github.io/qais-hospitel/" class="text-rose-400 hover:text-rose-300 text-xs font-medium flex items-center gap-1.5 transition-colors">View <i data-lucide="arrow-up-right" class="w-3 h-3"></i></a>
+                        </div>
+                    </div>
+
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="relative py-24 md:py-32">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-rose-950/5 to-transparent pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-5 md:px-8 relative z-10">
+            <div class="reveal mb-12">
+                <div class="line-accent mb-4"></div>
+                <h2 class="text-3xl md:text-4xl font-extralight tracking-tight">
+                    Work <span class="hero-gradient font-light">Experience</span>
+                </h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="reveal glass rounded-[20px] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6" style="transition-delay:100ms;">
+                    <div class="flex-shrink-0">
+                        <span class="text-xs font-medium px-4 py-2 rounded-xl bg-rose-600/15 text-rose-300 tracking-wider">2023 — Now</span>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-medium text-white mb-1">Senior Frontend Developer</h3>
+                        <p class="text-sm text-rose-400 font-medium mb-2">TechCorp Inc. — San Francisco</p>
+                        <p class="text-sm text-slate-500 font-light leading-relaxed">Lead frontend team building next-gen SaaS platform. Architected micro-frontend solutions reducing build times by 60%.</p>
+                    </div>
+                    <div class="flex-shrink-0 hidden md:block">
+                        <i data-lucide="briefcase" class="w-8 h-8 text-rose-500/20"></i>
+                    </div>
+                </div>
+
+                <div class="reveal glass rounded-[20px] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6" style="transition-delay:200ms;">
+                    <div class="flex-shrink-0">
+                        <span class="text-xs font-medium px-4 py-2 rounded-xl bg-rose-500/10 text-rose-300/80 tracking-wider">2021 — 2023</span>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-medium text-white mb-1">Full-Stack Developer</h3>
+                        <p class="text-sm text-rose-400 font-medium mb-2">StartupX — Remote</p>
+                        <p class="text-sm text-slate-500 font-light leading-relaxed">Scaled fintech app from 0 to 50K users. Built real-time payment processing and admin dashboards.</p>
+                    </div>
+                    <div class="flex-shrink-0 hidden md:block">
+                        <i data-lucide="briefcase" class="w-8 h-8 text-rose-500/15"></i>
+                    </div>
+                </div>
+
+                <div class="reveal glass rounded-[20px] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6" style="transition-delay:300ms;">
+                    <div class="flex-shrink-0">
+                        <span class="text-xs font-medium px-4 py-2 rounded-xl bg-rose-500/5 text-rose-300/60 tracking-wider">2019 — 2021</span>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-medium text-white mb-1">Frontend Developer</h3>
+                        <p class="text-sm text-rose-400 font-medium mb-2">DesignStudio — New York</p>
+                        <p class="text-sm text-slate-500 font-light leading-relaxed">Built responsive web apps for high-profile clients. Translated Figma mockups into pixel-perfect interfaces.</p>
+                    </div>
+                    <div class="flex-shrink-0 hidden md:block">
+                        <i data-lucide="briefcase" class="w-8 h-8 text-rose-500/10"></i>
+                    </div>
+                </div>
+
+                <div class="reveal glass rounded-[20px] p-6 md:p-8 flex flex-col md:flex-row md:items-center gap-6" style="transition-delay:400ms;">
+                    <div class="flex-shrink-0">
+                        <span class="text-xs font-medium px-4 py-2 rounded-xl bg-white/5 text-slate-500 tracking-wider">2018 — 2019</span>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-lg font-medium text-white mb-1">Junior Developer</h3>
+                        <p class="text-sm text-rose-400/60 font-medium mb-2">WebAgency — Los Angeles</p>
+                        <p class="text-sm text-slate-500 font-light leading-relaxed">Started professional journey with WordPress sites. Quickly progressed to independent React projects.</p>
+                    </div>
+                    <div class="flex-shrink-0 hidden md:block">
+                        <i data-lucide="briefcase" class="w-8 h-8 text-white/5"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="relative py-24 md:py-32">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+            <div class="reveal mb-12">
+                <div class="line-accent mb-4"></div>
+                <h2 class="text-3xl md:text-4xl font-extralight tracking-tight">
+                    Client <span class="hero-gradient font-light">Reviews</span>
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-4">
+                <div class="reveal glass rounded-[20px] p-7" style="transition-delay:100ms;">
+                    <div class="flex items-center gap-1 mb-5">
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                    </div>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed mb-6">"Working with Abdul Qadeer was a game-changer. He understood our vision and contributed ideas that significantly improved the final product."</p>
+                    <div class="flex items-center gap-3">
+                        <img src="https://picsum.photos/seed/rev-rose1/80/80.jpg" alt="" class="w-9 h-9 rounded-full object-cover">
+                        <div>
+                            <div class="text-sm font-medium text-white">Sarah Chen</div>
+                            <div class="text-[11px] text-slate-600">CEO, TechVentures</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal glass rounded-[20px] p-7" style="transition-delay:200ms;">
+                    <div class="flex items-center gap-1 mb-5">
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                    </div>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed mb-6">"Working with Abdul Qadeer was a game-changer. He understood our vision and contributed ideas that significantly improved the final product."
+</p>
+                    <div class="flex items-center gap-3">
+                        <img src="https://picsum.photos/seed/rev-rose2/80/80.jpg" alt="" class="w-9 h-9 rounded-full object-cover">
+                        <div>
+                            <div class="text-sm font-medium text-white">Marcus Rivera</div>
+                            <div class="text-[11px] text-slate-600">CTO, FinFlow</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="reveal glass rounded-[20px] p-7" style="transition-delay:300ms;">
+                    <div class="flex items-center gap-1 mb-5">
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                        <i data-lucide="star" class="w-3.5 h-3.5 text-amber-400 fill-amber-400"></i>
+                    </div>
+                    <p class="text-sm text-slate-400 font-light leading-relaxed mb-6">"The UI kit Abdul Qadeer created is incredible. Comprehensive, beautifully crafted, and our dev team loves it. Reused across 5 projects already."
+</p>
+                    <div class="flex items-center gap-3">
+                        <img src="https://picsum.photos/seed/rev-rose3/80/80.jpg" alt="" class="w-9 h-9 rounded-full object-cover">
+                        <div>
+                            <div class="text-sm font-medium text-white">Adanan</div>
+                            <div class="text-[11px] text-slate-600">Design Lead, PixelCraft</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="contact" class="relative py-24 md:py-32">
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[500px] h-[250px] bg-rose-600/8 rounded-full blur-[120px] pointer-events:none"></div>
+        <div class="max-w-7xl mx-auto px-5 md:px-8 relative z-10">
+            <div class="reveal mb-12">
+                <div class="line-accent mb-4"></div>
+                <h2 class="text-3xl md:text-4xl font-extralight tracking-tight">
+                    Let's <span class="hero-gradient font-light">Connect</span>
+                </h2>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-6">
+                <!-- Left Info -->
+                <div class="lg:col-span-4 space-y-4">
+                    <div class="reveal glass rounded-[20px] p-6" style="transition-delay:100ms;">
+                        <p class="text-sm text-slate-400 font-light leading-relaxed mb-6">Have a project in mind? I'd love to hear about it. Drop me a message and let's create something amazing together.</p>
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-rose-500/10 flex items-center justify-center"><i data-lucide="mail" class="w-4 h-4 text-rose-400"></i></div>
+                                <span class="text-sm text-slate-300 font-light">aq0871633@gmail.com</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-rose-500/10 flex items-center justify-center"><i data-lucide="phone" class="w-4 h-4 text-rose-400"></i></div>
+                                <span class="text-sm text-slate-300 font-light">03273726496</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-rose-500/10 flex items-center justify-center"> <a href="karachi location link - Google Search.html"></a><i data-lucide="map-pin" class="w-4 h-4 text-rose-400"></i></div>
+                                <span  class="text-sm text-slate-300 font-light">  karachi, pakistan </span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal glass rounded-[20px] p-6" style="transition-delay:200ms;">
+                        <div class="text-[10px] text-slate-600 font-medium tracking-widest uppercase mb-3">Follow Me</div>
+                        <div class="flex gap-2">
+                            <a href="#" class="w-9 h-9 rounded-lg bg-white/5 border border-white/8 flex items-center justify-center hover:bg-rose-500/10 hover:border-rose-500/20 transition-all duration-300"><i data-lucide="github" class="w-4 h-4 text-slate-500"></i></a>
+                            <a href="#" class="w-9 h-9 rounded-lg bg-white/5 border border-white/8 flex items-center justify-center hover:bg-rose-500/10 hover:border-rose-500/20 transition-all duration-300"><i data-lucide="linkedin" class="w-4 h-4 text-slate-500"></i></a>
+                            <a href="#" class="w-9 h-9 rounded-lg bg-white/5 border border-white/8 flex items-center justify-center hover:bg-rose-500/10 hover:border-rose-500/20 transition-all duration-300"><i data-lucide="twitter" class="w-4 h-4 text-slate-500"></i></a>
+                            <a href="#" class="w-9 h-9 rounded-lg bg-white/5 border border-white/8 flex items-center justify-center hover:bg-rose-500/10 hover:border-rose-500/20 transition-all duration-300"><i data-lucide="dribbble" class="w-4 h-4 text-slate-500"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-8">
+                    <form id="contactForm" class="reveal glass rounded-[20px] p-6 md:p-8" style="transition-delay:150ms;">
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label class="text-[10px] text-slate-600 font-medium tracking-widest uppercase mb-2 block">Name *</label>
+                                <input type="text" id="nameInput" placeholder="abdul qadeer" class="w-full bg-white/[0.03] border border-white/8 rounded-xl px-4 py-3 text-sm text-white font-light placeholder:text-slate-700 focus:outline-none transition-all duration-300">
+                            </div>
+                            <div>
+                                <label class="text-[10px] text-slate-600 font-medium tracking-widest uppercase mb-2 block">Email *</label>
+                                <input type="email" id="emailInput" placeholder="aq@example.com" class="w-full bg-white/[0.03] border border-white/8 rounded-xl px-4 py-3 text-sm text-white font-light placeholder:text-slate-700 focus:outline-none transition-all duration-300">
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="text-[10px] text-slate-600 font-medium tracking-widest uppercase mb-2 block">Subject</label>
+                            <input type="text" id="subjectInput" placeholder="Project Discussion" class="w-full bg-white/[0.03] border border-white/8 rounded-xl px-4 py-3 text-sm text-white font-light placeholder:text-slate-700 focus:outline-none transition-all duration-300">
+                        </div>
+                        <div class="mb-6">
+                            <label class="text-[10px] text-slate-600 font-medium tracking-widest uppercase mb-2 block">Message *</label>
+                            <textarea id="messageInput" rows="5" placeholder="Tell me about your project..." class="w-full bg-white/[0.03] border border-white/8 rounded-xl px-4 py-3 text-sm text-white font-light placeholder:text-slate-700 focus:outline-none transition-all duration-300 resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="shiny-btn w-full text-white text-sm font-medium px-6 py-3.5 rounded-xl flex items-center justify-center gap-2">
+                            Send Message <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <footer class="border-t border-white/4 py-10">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2.5">
+                <div class="w-6 h-6 rounded-md flex items-center justify-center" style="background: linear-gradient(135deg, #e11d48, #fda4af);">
+                    <span class="text-white text-[9px] font-bold">A</span>
+                </div>
+                <span class="text-slate-600 text-xs font-light">Abdul Qadeer</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="#about" class="text-slate-600 hover:text-rose-400 text-xs font-light transition-colors">About</a>
+                <a href="#projects" class="text-slate-600 hover:text-rose-400 text-xs font-light transition-colors">Projects</a>
+                <a href="#experience" class="text-slate-600 hover:text-rose-400 text-xs font-light transition-colors">Experience</a>
+                <a href="#contact" class="text-slate-600 hover:text-rose-400 text-xs font-light transition-colors">Contact</a>
+            </div>
+            <div class="text-[11px] text-slate-700 font-light">&copy; 2025. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <div id="toast" class="toast">
+        <div class="flex items-center gap-2">
+            <i data-lucide="check-circle" class="w-4 h-4"></i>
+            <span id="toastMessage">Message sent!</span>
+        </div>
+    </div>
+
+<script src="./main.js"></script>
+</body>
+</html>
